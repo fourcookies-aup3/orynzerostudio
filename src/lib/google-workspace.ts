@@ -11,9 +11,6 @@ export interface FreelancerRecord {
   rate?: string;
   equipment?: string;
   message?: string;
-  aiSummary?: string;
-  aiScore?: number;
-  aiMatchTags?: string[];
   createdAt: string;
 }
 

@@ -60,12 +60,12 @@ const OPEN_POSITIONS: JobPosition[] = [
     location: "Switzerland · Hybrid",
     contract: "Freelance / Project-Based",
     description:
-      "We are seeking an agile FPV pilot capable of chasing fast-moving subjects, executing millimeter-tight indoor single-takes, and navigating complex terrain with disciplined safety standards.",
+      "We are seeking an agile FPV pilot capable of chasing dynamic subjects, executing seamless indoor single-takes, and capturing movement with disciplined safety standards.",
     responsibilities: [
-      "Operate sub-250g micro quads and high-speed chase rigs on commercial shoots",
+      "Operate agile flight platforms and high-speed tracking cameras on commercial shoots",
       "Execute synchronized tracking lines alongside ground camera crews and athletes",
-      "Participate in pre-shoot flight path scouting and terrain risk assessments",
-      "Maintain custom flight gear, batteries, and backup components to studio standards",
+      "Participate in pre-shoot flight path scouting and location safety planning",
+      "Maintain flight equipment and backup components to studio standards",
     ],
     requirements: [
       "Valid EASA A1/A3 drone certifications & proven flight logs",

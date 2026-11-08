@@ -114,8 +114,8 @@ const translations: Record<Language, Record<string, string>> = {
     "job.fpv.dept": "Flight Operations",
     "job.fpv.loc": "Switzerland & Hybrid",
     "job.fpv.desc":
-      "Execute precision high-speed chase-cam flights, slow cinematic indoor passes, and heavy-lifter operations.",
-    "job.fpv.req1": 'Extensive experience flying 5" and 7" cinematic FPV quads',
+      "Execute precision high-speed tracking flights and slow cinematic indoor single-takes.",
+    "job.fpv.req1": "Extensive experience flying manual and cinematic FPV flight lines",
     "job.fpv.req2": "Valid EASA A1 and A3 open-category drone certifications",
     "job.fpv.req3": "Outstanding spatial awareness and stress resistance during live shoots",
 
@@ -397,8 +397,8 @@ const translations: Record<Language, Record<string, string>> = {
     "job.fpv.dept": "Flugbetrieb",
     "job.fpv.loc": "Schweiz & Hybrid",
     "job.fpv.desc":
-      "Präzise Hochgeschwindigkeits-Verfolgungsflüge, langsame kinoreife Indoor-Durchgänge und Schwerlastflüge.",
-    "job.fpv.req1": 'Umfangreiche Erfahrung mit 5" und 7" FPV-Cinewhoops',
+      "Präzise Hochgeschwindigkeits-Verfolgungsflüge und langsame kinoreife Indoor-Durchgänge.",
+    "job.fpv.req1": "Umfangreiche Erfahrung mit manuellem und kinoreifem FPV-Flug",
     "job.fpv.req2": "Gültige EASA A1 und A3 Open-Category Drohnenzertifizierungen",
     "job.fpv.req3": "Hervorragendes räumliches Vorstellungsvermögen und Stressresistenz",
 
@@ -681,8 +681,8 @@ const translations: Record<Language, Record<string, string>> = {
     "job.fpv.dept": "Opérations de Vol",
     "job.fpv.loc": "Suisse & Hybride",
     "job.fpv.desc":
-      "Exécutez des vols de poursuite précis à haute vitesse, des passages lents en intérieur et des opérations de levage lourd.",
-    "job.fpv.req1": 'Vaste expérience de vol avec des quads FPV de 5" et 7"',
+      "Exécutez des vols de suivi précis à haute vitesse et des passages lents en intérieur.",
+    "job.fpv.req1": "Vaste expérience de vol avec des trajectoires FPV cinématiques",
     "job.fpv.req2": "Certificats de drone EASA A1 et A3 open-category valides",
     "job.fpv.req3": "Excellente conscience spatiale et résistance au stress en tournage",
 

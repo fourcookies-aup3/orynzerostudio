@@ -53,9 +53,9 @@ const EXTENDED_SERVICES = [
     icon: Camera,
   },
   {
-    title: "Sub-250g Micro Quads",
+    title: "Delicate Interior Coverage",
     calligraphy: "delicate craft",
-    desc: "Whisper-quiet indoor flight platforms custom-engineered to fly close to people, artwork, and historic interiors.",
+    desc: "Whisper-quiet flight setups planned to navigate close to people, artwork, and intimate spaces with disciplined safety.",
     icon: Cpu,
   },
   {
@@ -71,9 +71,9 @@ const EXTENDED_SERVICES = [
     icon: Volume2,
   },
   {
-    title: "Flight Scouting & Safety Planning",
+    title: "Production Planning & Flight Safety",
     calligraphy: "disciplined craft",
-    desc: "Pre-shoot route simulation, terrain reconnaissance, site risk assessment, and precise coordination for complex flight paths.",
+    desc: "Pre-shoot route simulation, site risk assessment, and precise coordination for seamless on-set execution.",
     icon: ShieldCheck,
   },
   {

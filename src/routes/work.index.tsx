@@ -1,12 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowUpRight, Play, Compass, Film } from "lucide-react";
+import { ArrowUpRight, Play } from "lucide-react";
 import { PageHero } from "@/components/site/SectionHeader";
-import { projects } from "@/data/projects";
 import { showreel } from "@/data/site";
 import { useState } from "react";
 import { VideoPlayer } from "@/components/site/VideoPlayer";
 import { AnimatePresence, motion } from "motion/react";
 import { X } from "lucide-react";
+import { ProjectGallery } from "@/components/site/ProjectGallery";
 
 export const Route = createFileRoute("/work/")({
   head: () => ({
@@ -94,7 +94,7 @@ function WorkIndex() {
                     High-Velocity Aerials & Precision Proximity
                   </h3>
                   <p className="mt-1 text-xs text-silver/70 max-w-lg font-light leading-relaxed">
-                    A compilation of high-speed outdoor chase lines, close-proximity indoor passes, and Swiss alpine aerials.
+                    A compilation of dynamic chase lines, continuous indoor single-takes, and cinematic Swiss aerial perspectives.
                   </p>
                 </div>
                 <span className="font-mono text-[9px] uppercase tracking-wider text-white/80 bg-black/60 px-3 py-1.5 rounded-full border border-white/10 shrink-0">
@@ -104,120 +104,24 @@ function WorkIndex() {
             </div>
           </div>
 
-          {/* 2. Client Case Studies */}
+          {/* 2. Client Case Studies & Production Gallery */}
           <div className="space-y-8">
-            <div className="flex items-center justify-between border-b border-white/10 pb-4">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/10 pb-4">
               <div>
                 <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-accent font-semibold">
-                  Client Case Study
+                  Productions & Case Studies
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">
-                  Collaborative & Commercial Projects
+                  Cinematic Case Studies & Work
                 </h2>
               </div>
               <span className="font-mono text-[10px] text-silver/40 uppercase tracking-widest">
-                Switzerland
+                Switzerland · Boutique Production
               </span>
             </div>
 
-            <div className="grid gap-12">
-              {projects.map((p) => (
-                <div
-                  key={p.slug}
-                  className="rounded-3xl border border-white/10 bg-[#0a0a0d] p-7 sm:p-10 transition-all hover:border-white/20"
-                >
-                  <div className="grid gap-8 lg:grid-cols-12 items-start">
-                    {/* Visual Media Card */}
-                    <div className="lg:col-span-6">
-                      <Link
-                        to="/work/$slug"
-                        params={{ slug: p.slug }}
-                        className="group relative block aspect-video overflow-hidden rounded-2xl border border-white/10 bg-black cursor-pointer shadow-lg"
-                      >
-                        <img
-                          src={p.cover}
-                          alt={p.title}
-                          loading="lazy"
-                          className="size-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                          <span className="rounded-full bg-accent px-5 py-2 font-mono text-[9px] font-bold uppercase tracking-widest text-black">
-                            View Case Study
-                          </span>
-                        </div>
-                        <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white font-mono text-[9px] uppercase tracking-widest">
-                          <span>{p.category}</span>
-                          <span>{p.year}</span>
-                        </div>
-                      </Link>
-                    </div>
-
-                    {/* Case Study Details */}
-                    <div className="lg:col-span-6 space-y-4">
-                      <div className="flex items-center justify-between">
-                        <span className="font-mono text-[10px] uppercase tracking-widest text-accent font-semibold">
-                          Client: {p.client}
-                        </span>
-                        <span className="font-mono text-[10px] text-silver/40">{p.location}</span>
-                      </div>
-
-                      <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-                        <Link to="/work/$slug" params={{ slug: p.slug }} className="hover:text-accent transition-colors">
-                          {p.title}
-                        </Link>
-                      </h3>
-
-                      <p className="text-xs sm:text-sm text-silver/70 font-light leading-relaxed">
-                        {p.overview}
-                      </p>
-
-                      {/* Explicit Transparent Role Banner */}
-                      <div className="rounded-xl border border-accent/20 bg-accent/5 p-4 space-y-1">
-                        <span className="font-mono text-[8px] uppercase tracking-widest text-accent font-semibold block">
-                          ORYN ZERO's Exact Role
-                        </span>
-                        <p className="text-xs font-semibold text-white">
-                          {p.exactRole}
-                        </p>
-                        {p.credits && (
-                          <p className="text-[11px] text-silver/60 pt-1 font-light">
-                            <strong>Partner Credits:</strong> {p.credits.mainRecordingEditing} (Main Recording & Editing)
-                          </p>
-                        )}
-                      </div>
-
-                      <div className="pt-2">
-                        <span className="font-mono text-[8px] uppercase tracking-widest text-silver/40 block mb-2">
-                          Delivered Services by ORYN ZERO
-                        </span>
-                        <div className="flex flex-wrap gap-1.5">
-                          {p.services.map((s) => (
-                            <span
-                              key={s}
-                              className="font-mono text-[9px] text-silver/80 bg-white/5 border border-white/10 px-2.5 py-1 rounded-md"
-                            >
-                              {s}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-
-                      <div className="pt-4 flex items-center gap-4">
-                        <Link
-                          to="/work/$slug"
-                          params={{ slug: p.slug }}
-                          className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-mono text-[9px] font-bold uppercase tracking-widest text-black hover:bg-accent transition-colors"
-                        >
-                          <span>Full Case Study</span>
-                          <ArrowUpRight className="size-3.5" />
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
+            {/* Responsive Project Gallery with Category Filter and Cinematic Hover Effects */}
+            <ProjectGallery showFilter={true} />
           </div>
 
           {/* Direct CTA */}

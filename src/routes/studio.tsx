@@ -76,7 +76,7 @@ function StudioPage() {
               </span>
             </h3>
             <p className="text-sm leading-relaxed text-silver/80 font-light">
-              Finn directs and flies ORYN ZERO's productions. With deep experience building and tuning high-speed FPV quads as well as operating ground cinema packages, he bridges technical flight precision with human-led visual storytelling.
+              Finn directs and flies ORYN ZERO's productions. With deep experience in aerial cinematography and ground camera work, he bridges dynamic flight perspectives with human-led visual storytelling.
             </p>
             <p className="text-xs sm:text-sm leading-relaxed text-silver/60 font-light">
               Rather than relying on abstract studio layers, Finn is directly on location on every shoot—scouting lines, coordinating flight safety, and executing close-proximity tracking shots in close synchronization with athletes and brand directors.
@@ -156,15 +156,15 @@ function StudioPage() {
 
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {/* Finn Ryf */}
-            <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4">
+            <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
-                <FounderImage className="size-full object-cover grayscale" />
+                <FounderImage className="size-full object-cover grayscale transition-all duration-500 ease-out group-hover:grayscale-0 group-hover:scale-[1.03]" />
               </div>
               <div>
                 <span className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold block">
                   Founder
                 </span>
-                <h4 className="text-xl font-bold text-white mt-0.5">Finn Ryf</h4>
+                <h4 className="text-xl font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Finn Ryf</h4>
                 <p className="text-xs text-silver/70 font-light mt-2 leading-relaxed">
                   FPV pilot and cinematographer. Directs flight lines, close-proximity camera tracking, and editorial assembly.
                 </p>
@@ -181,7 +181,7 @@ function StudioPage() {
             </div>
 
             {/* Nick Honstetter */}
-            <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4">
+            <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
                 <MemberImage src={nickPhoto} alt="Nick Honstetter" />
               </div>
@@ -189,7 +189,7 @@ function StudioPage() {
                 <span className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold block">
                   Co-Founder
                 </span>
-                <h4 className="text-xl font-bold text-white mt-0.5">Nick Honstetter</h4>
+                <h4 className="text-xl font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Nick Honstetter</h4>
                 <p className="text-xs text-silver/70 font-light mt-2 leading-relaxed">
                   Cinematography, visual media, and photography. Coordinates ground camera setups, lighting, and brand media.
                 </p>
@@ -202,7 +202,7 @@ function StudioPage() {
             </div>
 
             {/* Tate Rittscher */}
-            <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4">
+            <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5 relative">
                 <div className="absolute top-3 left-3 z-10 rounded-full bg-accent/90 px-3 py-1 font-mono text-[8px] font-bold uppercase tracking-wider text-black">
                   Freelancer
@@ -213,7 +213,7 @@ function StudioPage() {
                 <span className="font-mono text-[9px] uppercase tracking-widest text-silver/50 font-semibold block">
                   Freelance Partner
                 </span>
-                <h4 className="text-xl font-bold text-white mt-0.5">Tate Rittscher</h4>
+                <h4 className="text-xl font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Tate Rittscher</h4>
                 <p className="text-xs text-silver/70 font-light mt-2 leading-relaxed">
                   Camera operator and editor. Supports high-tempo event coverage, b-roll cinematography, and on-site production assistance.
                 </p>

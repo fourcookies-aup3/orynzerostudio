@@ -117,8 +117,11 @@ function ProjectPageContent() {
     return <ProjectFallback />;
   }
 
-  const otherProjects = projects.filter((x) => x.slug !== p.slug);
-  const nextProject = otherProjects.length > 0 ? otherProjects[0] : null;
+  const currentIndex = projects.findIndex((x) => x.slug === p.slug);
+  const nextProject =
+    projects.length > 1 && currentIndex >= 0
+      ? projects[(currentIndex + 1) % projects.length]
+      : null;
 
   return (
     <div className="min-h-screen bg-[#050507] text-white">
@@ -165,12 +168,20 @@ function ProjectPageContent() {
               <span className="uppercase tracking-widest text-accent font-bold">
                 Production Credits:
               </span>
-              <span className="text-white">
-                <strong className="text-silver/50 font-normal">Main Recording / Editing:</strong> VISURE GMBH
-              </span>
-              <span className="text-white">
-                <strong className="text-silver/50 font-normal">Co-Filming / FPV Aerials:</strong> Finn Ryf (ORYN ZERO)
-              </span>
+              {p.credits ? (
+                <>
+                  <span className="text-white">
+                    <strong className="text-silver/50 font-normal">Main Recording / Editing:</strong> {p.credits.mainRecordingEditing}
+                  </span>
+                  <span className="text-white">
+                    <strong className="text-silver/50 font-normal">Co-Filming / FPV Aerials:</strong> {p.credits.coFilmingDroneShots}
+                  </span>
+                </>
+              ) : (
+                <span className="text-white">
+                  <strong className="text-silver/50 font-normal">Direction, Cinematography & Edit:</strong> ORYN ZERO Studio
+                </span>
+              )}
             </div>
             <span className="text-silver/50 uppercase tracking-widest shrink-0">
               Released {p.year}
@@ -246,14 +257,16 @@ function ProjectPageContent() {
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-white/5 bg-white/[0.01] p-4 space-y-1.5">
-                <span className="font-mono text-[8px] uppercase tracking-widest text-silver/50 font-bold block">
-                  VISURE GMBH Exact Role
-                </span>
-                <p className="text-xs text-silver/90 font-medium">
-                  Main Recording, Ground Cinematography, Edit & Color Grading
-                </p>
-              </div>
+              {p.credits && (
+                <div className="rounded-2xl border border-white/5 bg-white/[0.01] p-4 space-y-1.5">
+                  <span className="font-mono text-[8px] uppercase tracking-widest text-silver/50 font-bold block">
+                    VISURE GMBH Exact Role
+                  </span>
+                  <p className="text-xs text-silver/90 font-medium">
+                    Main Recording, Ground Cinematography, Edit & Color Grading
+                  </p>
+                </div>
+              )}
 
               <div className="space-y-4 pt-2 font-mono text-[10px]">
                 <div>

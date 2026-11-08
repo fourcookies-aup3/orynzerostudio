@@ -27,6 +27,7 @@ import { MemberImage } from "@/components/site/MemberImage";
 import nickPhoto from "@/assets/Nick.jpeg";
 import tatePhoto from "@/assets/Tate Rittscher.png";
 import { StudioTimeline } from "@/components/site/StudioTimeline";
+import { ProjectGallery } from "@/components/site/ProjectGallery";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -215,7 +216,7 @@ function HomePage() {
           className="relative px-6 py-20 sm:py-24 md:px-16 scroll-mt-28 bg-[#060608]/95 border-t border-white/10"
         >
           <FadeInOnScroll direction="up" distance={30}>
-            <div className="mx-auto max-w-5xl">
+            <div className="mx-auto max-w-6xl">
               {/* Header */}
               <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
                 <div>
@@ -228,94 +229,17 @@ function HomePage() {
                   </h2>
                 </div>
                 <p className="max-w-md text-xs sm:text-sm text-silver/70 font-light leading-relaxed">
-                  Real footage capturing athletic motion, low-altitude flight paths, and synchronized ground cinematography.
+                  Real footage capturing athletic motion, dynamic flight perspectives, and synchronized ground cinematography.
                 </p>
               </div>
 
-              {/* Grid: 2 Strong Cards (Showreel + Client Work) */}
-              <div className="grid gap-8 md:grid-cols-2">
-                {/* 1. Official Studio Showreel */}
-                <div
-                  onClick={() => setSelectedVideo(showreel.src)}
-                  className="group relative aspect-video overflow-hidden rounded-3xl border border-white/10 bg-black cursor-pointer shadow-xl transition-all duration-500 hover:border-accent/50 hover:-translate-y-1"
-                >
-                  <img
-                    src={showreel.poster}
-                    alt="ORYN ZERO Official Showreel"
-                    loading="lazy"
-                    className="size-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
-
-                  {/* Play Trigger */}
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="flex size-14 items-center justify-center rounded-full bg-accent text-black shadow-lg transition-transform duration-300 group-hover:scale-110">
-                      <Play className="size-5 fill-current ml-0.5" />
-                    </div>
-                  </div>
-
-                  <div className="absolute top-4 left-4 right-4 flex items-center justify-between font-mono text-[9px] uppercase tracking-widest text-silver/60">
-                    <span className="text-accent font-semibold">Studio Reel</span>
-                    <span>2026</span>
-                  </div>
-
-                  <div className="absolute bottom-5 left-5 right-5">
-                    <span className="font-mono text-[8px] uppercase tracking-widest text-accent block mb-1">
-                      ORYN ZERO Showreel
-                    </span>
-                    <h3 className="text-xl font-bold text-white tracking-tight">
-                      FPV Perspectives & Movement
-                    </h3>
-                    <p className="mt-1 text-xs text-silver/70 font-light line-clamp-1">
-                      High-speed chase lines, indoor single-takes, and Swiss alpine aerials.
-                    </p>
-                  </div>
-                </div>
-
-                {/* 2. Client Case Study: Parkour Day Stäfa */}
-                {projects[0] && (
-                  <div
-                    onClick={() => setActiveCaseStudy(projects[0])}
-                    className="group relative aspect-video overflow-hidden rounded-3xl border border-white/10 bg-black cursor-pointer shadow-xl transition-all duration-500 hover:border-accent/50 hover:-translate-y-1"
-                  >
-                    <img
-                      src={projects[0].cover}
-                      alt={projects[0].title}
-                      loading="lazy"
-                      className="size-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
-
-                    <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <span className="rounded-full bg-accent px-5 py-2 font-mono text-[9px] font-bold uppercase tracking-widest text-black">
-                        Explore Case Study
-                      </span>
-                    </div>
-
-                    <div className="absolute top-4 left-4 right-4 flex items-center justify-between font-mono text-[9px] uppercase tracking-widest text-silver/60">
-                      <span className="text-accent font-semibold">Client Project</span>
-                      <span>Switzerland</span>
-                    </div>
-
-                    <div className="absolute bottom-5 left-5 right-5">
-                      <span className="font-mono text-[8px] uppercase tracking-widest text-accent block mb-1">
-                        Client: {projects[0].client}
-                      </span>
-                      <h3 className="text-xl font-bold text-white tracking-tight">
-                        {projects[0].title}
-                      </h3>
-                      <p className="mt-1 font-mono text-[9px] text-silver/70">
-                        Role: {projects[0].exactRole}
-                      </p>
-                    </div>
-                  </div>
-                )}
-              </div>
+              {/* Responsive Project Gallery with Hover Effects */}
+              <ProjectGallery limit={4} showFilter={false} />
 
               {/* Case study credits indicator */}
-              <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/5 bg-white/[0.01] px-5 py-3 font-mono text-[9px] text-silver/60">
+              <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/5 bg-white/[0.01] px-5 py-3 font-mono text-[9px] text-silver/60">
                 <span>
-                  Transparent Production Credits: Collaboration with VISURE GMBH (Main Recording & Editing).
+                  Transparent Production Credits: Collaboration with VISURE GMBH (Main Recording & Editing) on Parkour Day Stäfa.
                 </span>
                 <Link
                   to="/work"
@@ -414,17 +338,17 @@ function HomePage() {
 
               <div className="grid gap-6 sm:grid-cols-3">
                 {/* Finn Ryf */}
-                <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4">
+                <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
                   <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
-                    <FounderImage className="size-full object-cover grayscale" />
+                    <FounderImage className="size-full object-cover grayscale transition-all duration-500 ease-out group-hover:grayscale-0 group-hover:scale-[1.03]" />
                   </div>
                   <div>
                     <span className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold block">
                       Founder
                     </span>
-                    <h4 className="text-lg font-bold text-white mt-0.5">Finn Ryf</h4>
+                    <h4 className="text-lg font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Finn Ryf</h4>
                     <p className="text-xs text-silver/70 font-light mt-1.5 leading-relaxed">
-                      FPV pilot and cinematographer. Handles high-speed chase lines, indoor fly-throughs, and editorial assembly.
+                      FPV pilot and cinematographer. Handles dynamic flight lines, indoor single-takes, and editorial assembly.
                     </p>
                     <div className="mt-3 flex gap-3 font-mono text-[8px] text-silver/40">
                       <a href={site.social.finn.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
@@ -435,7 +359,7 @@ function HomePage() {
                 </div>
 
                 {/* Nick Honstetter */}
-                <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4">
+                <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
                   <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
                     <MemberImage src={nickPhoto} alt="Nick Honstetter" />
                   </div>
@@ -443,7 +367,7 @@ function HomePage() {
                     <span className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold block">
                       Co-Founder
                     </span>
-                    <h4 className="text-lg font-bold text-white mt-0.5">Nick Honstetter</h4>
+                    <h4 className="text-lg font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Nick Honstetter</h4>
                     <p className="text-xs text-silver/70 font-light mt-1.5 leading-relaxed">
                       Cinematography and visual media. Focuses on ground camera packages, brand photography, and color balance.
                     </p>
@@ -456,7 +380,7 @@ function HomePage() {
                 </div>
 
                 {/* Tate Rittscher */}
-                <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4">
+                <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
                   <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5 relative">
                     <div className="absolute top-3 left-3 z-10 rounded-full bg-accent/90 px-2.5 py-0.5 font-mono text-[8px] font-bold uppercase tracking-wider text-black">
                       Freelancer
@@ -467,7 +391,7 @@ function HomePage() {
                     <span className="font-mono text-[9px] uppercase tracking-widest text-silver/50 font-semibold block">
                       Freelance Partner
                     </span>
-                    <h4 className="text-lg font-bold text-white mt-0.5">Tate Rittscher</h4>
+                    <h4 className="text-lg font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Tate Rittscher</h4>
                     <p className="text-xs text-silver/70 font-light mt-1.5 leading-relaxed">
                       Camera operator and video editor. Supports on-site shoots, second-camera angles, and event b-roll.
                     </p>

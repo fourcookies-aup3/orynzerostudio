@@ -12,9 +12,6 @@ export const INITIAL_FREELANCERS: FreelancerRecord[] = [
     rate: "1,100 CHF / day",
     equipment: "Ground Cinematography, Prime Lenses, Event Lighting & Audio Systems",
     message: "Specializing in high-end events, cinematic film productions, and operating camera packages for top-tier visual results.",
-    aiSummary: "Experienced videographer with extensive background in high-end events, documentary film production, and camera operations.",
-    aiScore: 98,
-    aiMatchTags: ["High-End Events", "Film Production", "Cinematography", "Videography"],
     createdAt: "2026-08-01 14:30",
   },
   {
@@ -28,9 +25,6 @@ export const INITIAL_FREELANCERS: FreelancerRecord[] = [
     rate: "1,450 CHF / day",
     equipment: "Large-Format Cinema Systems, Anamorphic Optics, Commercial Lighting Rigs",
     message: "10+ years directing commercial cinematography for luxury, automotive, and outdoor action brands across Europe.",
-    aiSummary: "Seasoned DP with exceptional mastery over anamorphic framing and large-format cinematic lighting.",
-    aiScore: 96,
-    aiMatchTags: ["Cinematography", "Anamorphic", "Automotive"],
     createdAt: "2026-08-03 09:15",
   },
   {
@@ -44,9 +38,6 @@ export const INITIAL_FREELANCERS: FreelancerRecord[] = [
     rate: "1,600 CHF / day",
     equipment: "High-Speed Chase FPV Quads, Heavy-Lift Aerial Systems, Indoor Proximity Platforms",
     message: "Acrobatic FPV precision pilot specializing in extreme sports tracking, high-speed mountain chases, and indoor fly-throughs.",
-    aiSummary: "High-level FPV pilot capable of carrying cinema payloads through tight high-speed maneuvers.",
-    aiScore: 99,
-    aiMatchTags: ["FPV Cinematography", "Extreme High-Speed", "Aerial Systems"],
     createdAt: "2026-08-05 11:20",
   },
   {
@@ -60,9 +51,6 @@ export const INITIAL_FREELANCERS: FreelancerRecord[] = [
     rate: "1,200 CHF / day",
     equipment: "Master Color Suite, Calibrated Reference Monitoring, Multi-Format Post Workstation",
     message: "Specializing in refined color grading for luxury brands, automotive, and cinematic documentary shorts.",
-    aiSummary: "Exceptional colorist with refined aesthetic taste in rich film-emulation grain and contrast balance.",
-    aiScore: 94,
-    aiMatchTags: ["Color Grading", "Film Emulation", "Post-Production"],
     createdAt: "2026-08-08 16:45",
   },
 ];

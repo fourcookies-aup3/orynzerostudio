@@ -31,14 +31,14 @@ export const TIMELINE_DATA: TimelineMilestone[] = [
     calligraphySubtitle: "the genesis & first flight",
     title: "The Founding of ORYN ZERO & Debut Production",
     story:
-      "ORYN ZERO Studio was officially founded in Switzerland in 2026 with a clear cinematic conviction: camera movement should carry intention, momentum, and physical reality. We established our studio around custom-tuned agile FPV quads, fluid ground cinematography, and a complete in-house post-production suite. In our founding year, we delivered our first major production—partnering with VISURE GMBH on the high-energy Parkour Day Stäfa film, executing synchronized close-proximity athlete chase lines alongside ground camera crews.",
+      "ORYN ZERO Studio was officially founded in Switzerland in 2026 with a clear cinematic conviction: camera movement should carry intention, momentum, and physical reality. We established our studio around dynamic aerial perspectives, fluid ground cinematography, and a complete in-house post-production suite. In our founding year, we delivered our first major production—collaborating with VISURE GMBH on the high-energy Parkour Day Stäfa film, executing nice drone chases and spot showcasing, alongside the perfect ground camera crews. Thank you Janis!",
     capabilitiesAdded: [
       "Official founding of ORYN ZERO Studio in Switzerland",
       "Debut collaborative project: Parkour Day Stäfa with VISURE GMBH",
-      "Dynamic close-proximity FPV chase lines following athletes across obstacles",
-      "Synchronized dual-operator cinematography (FPV pilot + ground camera)",
+      "Dynamic close-proximity flight lines following athletes across obstacles",
+      "Synchronized dual-operator cinematography (aerial specialist + ground camera)",
       "Dedicated in-house narrative editing, filmic color grading, and tactile sound design",
-      "Sub-250g indoor quad builds and high-speed exterior chase platforms",
+      "Continuous single-take walkthroughs and multi-angle production capabilities",
     ],
     highlight: "Studio officially founded in Switzerland; debut release of the Parkour Day Stäfa collaborative event film.",
   },

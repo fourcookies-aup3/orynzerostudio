@@ -38,23 +38,23 @@ export const CORE_SERVICES: ServiceGroup[] = [
     number: "01",
     calligraphyNote: "kinetic perspective",
     title: "FPV & Dynamic Aerials",
-    tagline: "Dynamic indoor, outdoor, automotive, action sport, and architectural filming.",
+    tagline: "Dynamic indoor, outdoor, event, action, and architectural filming.",
     description:
-      "We operate specialized FPV drones and agile flight platforms engineered to move with subjects in real time. Rather than distant flyovers, our camera matches momentum—chasing downhill lines, threading tight indoor corridors in a single uncut take, skimming surfaces, and revealing spaces from angles conventional camera cranes, jibs, and helicopters cannot reach.",
+      "We operate specialized flight platforms engineered to move with subjects in real time. Rather than distant flyovers, our camera matches momentum—moving through spaces in a single uncut take and revealing perspectives conventional cameras cannot reach.",
     capabilities: [
-      "High-speed chase tracking (automotive, athletes, cycling, drift lines)",
-      "Continuous indoor single-take walkthroughs (offices, villas, venues)",
-      "Proximity gap fly-throughs & tight architectural navigation",
-      "Sub-250g ultra-lightweight micro quads for delicate spaces",
-      "Cinematic mountain, alpine ridge & natural landscape reveals",
-      "Low-altitude skimming and rapid elevation transitions",
+      "Dynamic subject tracking planned around the pace of the production",
+      "Continuous interior walkthroughs and immersive spatial reveals",
+      "Seamless transitions linking architecture with outdoor environments",
+      "Close-proximity camera flow coordinated with strict safety standards",
+      "Movement-first visual storytelling tailored to events and brand campaigns",
+      "Synchronized camera takes prepared for post-production finishing",
     ],
     specs: [
-      { label: "Flight Scope", value: "High-Speed Dynamic Chases & Sub-250g Indoor Takes" },
-      { label: "Environment", value: "Complex Interiors, Mountain Terrain & Live Events" },
-      { label: "Flight Craft", value: "Custom-Tuned Agile Drone Platforms" },
+      { label: "Production Style", value: "Movement-Led Storytelling & Dynamic Perspectives" },
+      { label: "Application", value: "Brand Campaigns, Event Recaps & Spatial Showcases" },
+      { label: "Collaboration", value: "Full Production Direction or Specialized Co-Filming" },
     ],
-    deliverables: "Stabilized cinematic flight takes, graded master sequences, and synchronized natural sound.",
+    deliverables: "Stabilized cinematic takes, graded master sequences, and synchronized natural sound.",
     icon: Compass,
   },
   {
@@ -62,12 +62,12 @@ export const CORE_SERVICES: ServiceGroup[] = [
     number: "02",
     calligraphyNote: "narrative momentum",
     title: "Brand & Event Films",
-    tagline: "Creative planning, ground cinematography, FPV integration, and complete film direction.",
+    tagline: "Creative planning, ground cinematography, aerial integration, and complete film direction.",
     description:
-      "We produce complete commercial films from initial treatment to final release. By pairing fluid ground camera operators with synchronized FPV perspectives, we capture both intimate human connection and expansive kinetic energy. Designed for forward-thinking brands, luxury hospitality, sports events, festivals, and architectural showcases.",
+      "We produce complete commercial films from initial treatment to final release. By pairing fluid ground camera operators with synchronized aerial perspectives, we capture both intimate human connection and expansive kinetic energy. Designed for forward-thinking brands, luxury hospitality, sports events, festivals, and architectural showcases.",
     capabilities: [
       "Concept treatment, visual shot-lists & storyboarding",
-      "Synchronized dual-operator coverage (FPV pilot + ground DP)",
+      "Synchronized dual-operator coverage (aerial specialist + ground DP)",
       "Fluid ground gimbal tracking & handheld cinema camera work",
       "Commercial brand films, launch campaigns & teaser cutdowns",
       "Luxury architecture, boutique hotel & spatial showcases",
@@ -93,13 +93,13 @@ export const CORE_SERVICES: ServiceGroup[] = [
       "Rhythm-based narrative & high-tempo montage editing",
       "Bespoke filmic color grading with natural contrast & rich tones",
       "Tactile sound design, custom engine Foley & spatial audio mixes",
-      "Visual cleanups, speed-ramp smoothing & invisible wire removal",
+      "Visual cleanups, speed-ramp smoothing & invisible retouching",
       "Multi-ratio export packages (16:9 cinema, 9:16 vertical, 4:5 social)",
       "Audio stem mastering for web, broadcast, and presentation screens",
     ],
     specs: [
       { label: "Color Palette", value: "Bespoke Filmic Contrast & Natural Skin Tones" },
-      { label: "Sound Design", value: "Custom Spatial Foley & Aerodynamic Acoustics" },
+      { label: "Sound Design", value: "Custom Spatial Foley & Movement Acoustics" },
       { label: "Deliverable Format", value: "Full-Resolution Master Packages & Web Cuts" },
     ],
     deliverables: "Mastered films, balanced audio stems, and multi-format exports for broadcast and web.",
@@ -115,9 +115,9 @@ const EXTENDED_CAPABILITIES = [
     icon: Video,
   },
   {
-    title: "High-Speed Chase Tracking",
+    title: "High-Speed Subject Tracking",
     calligraphy: "pure momentum",
-    desc: "Close-proximity following of vehicles, extreme sports athletes, and high-tempo live performances with surgical precision.",
+    desc: "Close-proximity following of vehicles, sports athletes, and live performances with disciplined precision.",
     icon: Compass,
   },
   {
@@ -129,7 +129,7 @@ const EXTENDED_CAPABILITIES = [
   {
     title: "Tactile Foley & Sound Design",
     calligraphy: "sensory depth",
-    desc: "Synthesizing aerodynamic speed rushes, mechanical engine frequencies, and atmospheric audio to make visual flight tangible.",
+    desc: "Synthesizing aerodynamic speed rushes, mechanical frequencies, and atmospheric audio to make visual flight tangible.",
     icon: Volume2,
   },
   {
@@ -139,15 +139,15 @@ const EXTENDED_CAPABILITIES = [
     icon: Camera,
   },
   {
-    title: "Flight Scouting & Safety Planning",
+    title: "Production Planning & Flight Safety",
     calligraphy: "disciplined craft",
-    desc: "Pre-shoot route simulation, terrain reconnaissance, site risk assessment, and precise coordination for complex flight paths.",
+    desc: "Pre-shoot route simulation, site risk assessment, and precise coordination for seamless on-set execution.",
     icon: ShieldCheck,
   },
   {
-    title: "Custom Agile Drone Builds",
-    calligraphy: "engineered precision",
-    desc: "Hand-tuned flight electronics and sub-250g micro platforms customized for whisper-quiet flight in delicate heritage interiors.",
+    title: "Whisper-Quiet Interior Coverage",
+    calligraphy: "delicate spaces",
+    desc: "Agile, lightweight flight cameras engineered for quiet recording in intimate interiors, heritage spaces, and event venues.",
     icon: Cpu,
   },
   {
@@ -309,7 +309,7 @@ export const StickyOffersShowcase: React.FC<StickyOffersShowcaseProps> = ({ onSe
 
                   <div className="pt-2">
                     <span className="font-mono text-[8px] uppercase tracking-widest text-silver/40 block mb-3 font-semibold">
-                      Included Capabilities & Workflows
+                      Creative Scope & Focus
                     </span>
                     <ul className="grid gap-2.5 sm:grid-cols-2 text-xs text-silver/80">
                       {activeService.capabilities.map((cap, i) => (
@@ -388,7 +388,7 @@ export const StickyOffersShowcase: React.FC<StickyOffersShowcaseProps> = ({ onSe
               </h3>
             </div>
             <p className="text-xs text-silver/50 font-light max-w-sm leading-relaxed">
-              From sub-250g delicate indoor quads to synchronized dual-operator cinema setups and tactile sound design.
+              From continuous single-take walkthroughs to synchronized multi-angle cinema setups and tactile sound design.
             </p>
           </div>
 

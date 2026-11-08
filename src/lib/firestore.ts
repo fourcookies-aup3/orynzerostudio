@@ -83,9 +83,6 @@ export async function saveFreelancerToFirestore(record: FreelancerRecord): Promi
       rate: record.rate || '',
       equipment: record.equipment || '',
       message: record.message || '',
-      aiSummary: record.aiSummary || '',
-      aiScore: record.aiScore || 0,
-      aiMatchTags: record.aiMatchTags || [],
       createdAt: record.createdAt || new Date().toISOString(),
     });
   } catch (error) {
