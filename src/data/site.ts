@@ -30,7 +30,7 @@ export const site = {
   tagline: "Films built around movement",
   description:
     "Boutique film studio based in Switzerland. Combining dynamic FPV aerials, ground cinematography, and post-production for brands, events, and places.",
-  email: "orynzerostudio@gmail.com",
+  email: "project@orynzerostudio.ch",
   location: "Switzerland",
   social: {
     instagram: "https://www.instagram.com/orynzerostudio/",
