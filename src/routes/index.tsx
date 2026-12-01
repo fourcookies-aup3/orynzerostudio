@@ -26,6 +26,7 @@ import { FounderImage } from "@/components/site/FounderImage";
 import { MemberImage } from "@/components/site/MemberImage";
 import nickPhoto from "@/assets/Nick.jpeg";
 import tatePhoto from "@/assets/Tate Rittscher.png";
+import timothyPhoto from "@/assets/Timothy.jpg";
 import { StudioTimeline } from "@/components/site/StudioTimeline";
 import { ProjectGallery } from "@/components/site/ProjectGallery";
 
@@ -316,6 +317,7 @@ function HomePage() {
             - Finn Ryf (Founder · FPV Pilot / Cinematographer)
             - Nick Honstetter (Co-Founder · Cinematography)
             - Tate Rittscher (Freelancer · Camera Operator)
+            - Timothy Woischnik (Photographer & Editor)
         ================================================================= */}
         <section
           id="team"
@@ -323,7 +325,7 @@ function HomePage() {
           className="relative px-6 py-20 sm:py-24 md:px-16 scroll-mt-28 bg-[#040406]"
         >
           <FadeInOnScroll direction="up" distance={30}>
-            <div className="mx-auto max-w-5xl">
+            <div className="mx-auto max-w-6xl">
               <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
                 <div>
                   <SectionLabel id="04">People</SectionLabel>
@@ -332,11 +334,11 @@ function HomePage() {
                   </h3>
                 </div>
                 <p className="max-w-md text-xs sm:text-sm text-silver/70 font-light leading-relaxed">
-                  A focused core team handling camera rigs, flight paths, and post-production with hands-on dedication.
+                  A focused core team handling camera rigs, flight paths, photography, and post-production with hands-on dedication.
                 </p>
               </div>
 
-              <div className="grid gap-6 sm:grid-cols-3">
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                 {/* Finn Ryf */}
                 <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
                   <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
@@ -400,6 +402,29 @@ function HomePage() {
                         Instagram ↗
                       </a>
                     </div>
+                  </div>
+                </div>
+
+                {/* Timothy Woischnik */}
+                <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
+                  <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
+                    <MemberImage src={timothyPhoto} alt="Timothy Woischnik" className="object-top" />
+                  </div>
+                  <div>
+                    <span className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold block">
+                      Photographer &amp; Editor
+                    </span>
+                    <h4 className="text-lg font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Timothy Woischnik</h4>
+                    <p className="text-xs text-silver/70 font-light mt-1.5 leading-relaxed">
+                      Photographer and video editor. Focuses on editorial still photography, rhythmic film editing, and visual finishing.
+                    </p>
+                    {site.social.timothy.instagram && (
+                      <div className="mt-3 flex gap-3 font-mono text-[8px] text-silver/40">
+                        <a href={site.social.timothy.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                          Instagram ↗
+                        </a>
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>

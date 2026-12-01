@@ -5,6 +5,7 @@ import { FounderImage } from "@/components/site/FounderImage";
 import { MemberImage } from "@/components/site/MemberImage";
 import nickPhoto from "@/assets/Nick.jpeg";
 import tatePhoto from "@/assets/Tate Rittscher.png";
+import timothyPhoto from "@/assets/Timothy.jpg";
 import { StudioTimeline } from "@/components/site/StudioTimeline";
 import { ArrowUpRight, ArrowRight, MapPin, Sparkles } from "lucide-react";
 
@@ -154,7 +155,7 @@ function StudioPage() {
             </p>
           </div>
 
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {/* Finn Ryf */}
             <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
@@ -222,6 +223,29 @@ function StudioPage() {
                     Instagram
                   </a>
                 </div>
+              </div>
+            </div>
+
+            {/* Timothy Woischnik */}
+            <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-6 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
+              <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
+                <MemberImage src={timothyPhoto} alt="Timothy Woischnik" className="object-top" />
+              </div>
+              <div>
+                <span className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold block">
+                  Photographer &amp; Editor
+                </span>
+                <h4 className="text-xl font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Timothy Woischnik</h4>
+                <p className="text-xs text-silver/70 font-light mt-2 leading-relaxed">
+                  Photographer and video editor. Focuses on editorial still photography, rhythmic film editing, and visual finishing.
+                </p>
+                {site.social.timothy.instagram && (
+                  <div className="mt-4 flex gap-3 font-mono text-[9px] text-silver/40">
+                    <a href={site.social.timothy.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                      Instagram
+                    </a>
+                  </div>
+                )}
               </div>
             </div>
           </div>
