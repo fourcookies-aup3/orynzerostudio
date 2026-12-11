@@ -43,20 +43,37 @@ export const TIMELINE_DATA: TimelineMilestone[] = [
     highlight: "Studio officially founded in Switzerland; debut release of the Parkour Day Stäfa collaborative event film.",
   },
   {
+    year: "GLOBAL",
+    badge: "GOING INTERNATIONAL",
+    calligraphySubtitle: "beyond borders",
+    title: "OrynZERO Studio Goes International",
+    story:
+      "Expanding beyond Swiss borders, OrynZERO Studio is taking our movement-first cinematography international—and we are now officially accepting international requests. Through our partnership with France-based freelance FPV pilot Matthias Zopire, we combine fast-paced sports shoots with cinematic chases and precision fly-throughs across borders, uniting Swiss studio direction with agile European flight talent.",
+    capabilitiesAdded: [
+      "Officially accepting international production requests across Europe & worldwide",
+      "Cross-border creative partnership with France-based FPV pilot Matthias Zopire",
+      "Fast sports shoots paired with high-speed cinematic chases & fly-throughs",
+      "Multi-country on-location deployment from Switzerland and France",
+      "Integrated editing, filmic color grading, and sound design for international clients",
+    ],
+    highlight:
+      "Now officially accepting international production requests, anchored by our cross-border FPV partnership with Matthias Zopire in France.",
+  },
+  {
     year: "NEXT",
     badge: "COMING SOON",
     calligraphySubtitle: "the next chapter",
     title: "Upcoming Productions & Next Era",
     story:
-      "What lies directly ahead for ORYN ZERO. We are actively in pre-production on our next wave of commercial collaborations, brand films, and kinetic visual experiments. Our upcoming slate focuses on unbroken single-take architectural walkthroughs, high-speed automotive tracking lines, luxury hospitality films, and self-produced movement pieces across Switzerland and Europe.",
+      "What lies directly ahead for ORYN ZERO. We are actively in pre-production on our next wave of commercial collaborations, brand films, and kinetic visual experiments. Our upcoming slate focuses on unbroken single-take architectural walkthroughs, high-speed automotive tracking lines, luxury hospitality films, and self-produced movement pieces across Switzerland, Europe, and international destinations.",
     capabilitiesAdded: [
       "Upcoming commercial brand films & event coverage (currently in pre-production)",
       "Uncut indoor-to-outdoor continuous single-take architectural showcases",
       "High-speed automotive & action tracking sequences",
       "Expanded multi-ratio delivery packages for cinema (16:9) and vertical social (9:16)",
-      "Bespoke creative direction and treatment development for upcoming partners",
+      "Bespoke creative direction and treatment development for international partners",
     ],
-    highlight: "New projects, experimental films & brand collaborations currently in pre-production. Coming soon...",
+    highlight: "New projects, experimental films & international collaborations currently in pre-production. Coming soon...",
     isNext: true,
   },
 ];
@@ -64,6 +81,7 @@ export const TIMELINE_DATA: TimelineMilestone[] = [
 export function StudioTimeline() {
   const [activeIndex, setActiveIndex] = useState<number>(0); // Default to 2026 (Founding)
   const current = TIMELINE_DATA[activeIndex];
+  const nextMilestone = activeIndex < TIMELINE_DATA.length - 1 ? TIMELINE_DATA[activeIndex + 1] : null;
 
   return (
     <section className="relative px-6 py-24 sm:py-32 md:px-16 bg-[#040406] border-t border-b border-white/10 overflow-hidden">
@@ -86,23 +104,23 @@ export function StudioTimeline() {
             <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight uppercase">
               2026 Founding &{" "}
               <span className="font-script text-accent normal-case font-normal text-4xl sm:text-6xl pl-1">
-                what's next
+                going international
               </span>
             </h2>
           </div>
 
           <p className="text-xs sm:text-sm text-silver/60 font-light max-w-sm leading-relaxed">
-            Founded in Switzerland in 2026. Explore our founding milestones, first collaborative film project, and what is coming next.
+            Founded in Switzerland in 2026 and now accepting international requests. Explore our studio milestones, partnerships, and what is coming next.
           </p>
         </div>
 
-        {/* Interactive Scrub Bar / Milestone Selector (2026 & NEXT) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12 max-w-2xl mx-auto">
+        {/* Interactive Scrub Bar / Milestone Selector */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12 max-w-4xl mx-auto">
           {TIMELINE_DATA.map((milestone, idx) => {
             const isActive = activeIndex === idx;
             return (
               <button
-                key={milestone.year}
+                key={`${milestone.year}-${idx}`}
                 type="button"
                 onClick={() => setActiveIndex(idx)}
                 className={`group relative text-left p-6 rounded-2xl border transition-all duration-300 cursor-pointer ${
@@ -156,7 +174,7 @@ export function StudioTimeline() {
         {/* Active Chapter Card */}
         <AnimatePresence mode="wait">
           <motion.div
-            key={current.year}
+            key={`${current.year}-${activeIndex}`}
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -15 }}
@@ -168,7 +186,7 @@ export function StudioTimeline() {
             }`}
           >
             {/* Background subtle watermark year */}
-            <span className="absolute -right-6 -bottom-10 font-mono text-[160px] sm:text-[220px] font-black text-white/[0.02] select-none pointer-events-none leading-none">
+            <span className="absolute -right-6 -bottom-10 font-mono text-[120px] sm:text-[180px] font-black text-white/[0.02] select-none pointer-events-none leading-none">
               {current.year}
             </span>
 
@@ -243,19 +261,21 @@ export function StudioTimeline() {
                       </Link>
                     </div>
                   ) : (
-                    <div className="flex items-center justify-between w-full">
+                    <div className="flex flex-wrap items-center justify-between gap-3 w-full">
                       <span className="font-mono text-[9px] text-silver/50 uppercase tracking-widest">
-                        Chapter 1 of 2 · Founding
+                        Chapter {activeIndex + 1} of {TIMELINE_DATA.length} · {current.year}
                       </span>
 
-                      <button
-                        type="button"
-                        onClick={() => setActiveIndex(1)}
-                        className="font-mono text-[9px] uppercase tracking-widest text-accent hover:text-white transition-colors flex items-center gap-1.5 cursor-pointer"
-                      >
-                        <span className="font-script text-base normal-case">view</span>
-                        <span>Next Era (Coming Soon) ↗</span>
-                      </button>
+                      {nextMilestone && (
+                        <button
+                          type="button"
+                          onClick={() => setActiveIndex(activeIndex + 1)}
+                          className="font-mono text-[9px] uppercase tracking-widest text-accent hover:text-white transition-colors flex items-center gap-1.5 cursor-pointer"
+                        >
+                          <span className="font-script text-base normal-case">view</span>
+                          <span>{nextMilestone.badge} ↗</span>
+                        </button>
+                      )}
                     </div>
                   )}
                 </div>

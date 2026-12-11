@@ -50,6 +50,9 @@ export const site = {
     timothy: {
       instagram: "https://www.instagram.com/timothywoischnik?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==",
     },
+    matthias: {
+      instagram: "https://www.instagram.com/mz_fpv__drone_intense",
+    },
   },
 };
 

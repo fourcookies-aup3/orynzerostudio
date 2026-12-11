@@ -27,6 +27,7 @@ import { MemberImage } from "@/components/site/MemberImage";
 import nickPhoto from "@/assets/Nick.jpeg";
 import tatePhoto from "@/assets/Tate Rittscher.png";
 import timothyPhoto from "@/assets/Timothy.jpg";
+import matthiasPhoto from "@/assets/Matt photo FPV.jpg";
 import { StudioTimeline } from "@/components/site/StudioTimeline";
 import { ProjectGallery } from "@/components/site/ProjectGallery";
 
@@ -318,6 +319,7 @@ function HomePage() {
             - Nick Honstetter (Co-Founder · Cinematography)
             - Tate Rittscher (Freelancer · Camera Operator)
             - Timothy Woischnik (Photographer & Editor)
+            - Matthias Zopire (FPV Pilot · France)
         ================================================================= */}
         <section
           id="team"
@@ -338,7 +340,7 @@ function HomePage() {
                 </p>
               </div>
 
-              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {/* Finn Ryf */}
                 <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
                   <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5">
@@ -425,6 +427,30 @@ function HomePage() {
                         </a>
                       </div>
                     )}
+                  </div>
+                </div>
+
+                {/* Matthias Zopire */}
+                <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-5 space-y-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04] cursor-pointer">
+                  <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-black border border-white/5 relative">
+                    <div className="absolute top-3 left-3 z-10 rounded-full bg-accent/90 px-2.5 py-0.5 font-mono text-[8px] font-bold uppercase tracking-wider text-black">
+                      Freelancer
+                    </div>
+                    <MemberImage src={matthiasPhoto} alt="Matthias Zopire" className="object-top" />
+                  </div>
+                  <div>
+                    <span className="font-mono text-[9px] uppercase tracking-widest text-silver/50 font-semibold block">
+                      Freelance Partner · FPV Pilot · France
+                    </span>
+                    <h4 className="text-lg font-bold text-white mt-0.5 group-hover:text-accent transition-colors">Matthias Zopire</h4>
+                    <p className="text-xs text-silver/70 font-light mt-1.5 leading-relaxed">
+                      FPV pilot based in France. Combines fast sports shoots with cinematic chases and fluid fly-throughs.
+                    </p>
+                    <div className="mt-3 flex gap-3 font-mono text-[8px] text-silver/40">
+                      <a href={site.social.matthias.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                        Instagram ↗
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
